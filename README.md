@@ -10,10 +10,7 @@ Aplicación compuesta por 3 contenedores:
 
 1. Clonar el repositorio
 2. Crear el archivo `.env` con las variables de entorno
-3. Ejecutar:
-```bash
-docker compose up --build -d
-```
+3. Ejecutar: docker compose up --build -d
 4. Cargar datos de prueba: http://localhost:3000/api/seed
 5. Abrir el frontend: http://localhost:8080
 
@@ -26,7 +23,8 @@ docker compose up --build -d
 | db | postgres:14.3 | 5432 |
 
 ## Redes y Volúmenes
-- Red: `teslo-network` (bridge)
-- Volumen: `postgres-data` (persistencia de datos)
+- Red: teslo-network (bridge)
+- Volumen: postgres-data (persistencia de datos)
 
 ## Detener la aplicación
+docker compose down
